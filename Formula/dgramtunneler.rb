@@ -1,8 +1,8 @@
 class Dgramtunneler < Formula
   desc "Forward UDP multicast datagrams through a TCP tunnel"
   homepage "https://github.com/MarkoPaul0/DatagramTunneler"
-  url "https://github.com/MarkoPaul0/DatagramTunneler/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "d978c7f2ee5a5c105f0a824a520024b5fe3f33514f77f61acafb9447bd46fe7c"
+  url "https://github.com/MarkoPaul0/DatagramTunneler/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "821c1d0b9d3ac18e5a7fc3778c4703aad17f7d2a756552f0b87a028405194255"
   license "GPL-3.0-only"
 
   depends_on "cmake" => :build
